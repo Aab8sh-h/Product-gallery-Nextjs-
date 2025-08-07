@@ -1,5 +1,6 @@
-import "../globals.css";
+import "../app/globals.css";
 import Navbar from "../components/Navbar";
+import { SearchProvider } from "../context/SearchContext";
 
 export const metadata = {
   title: "Product Gallery",
