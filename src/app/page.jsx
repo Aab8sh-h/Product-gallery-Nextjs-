@@ -1,15 +1,8 @@
-"use client";
-
-import { useState } from "react";
 import Link from "next/link";
 import products from "@/data/products.json";
 
-export default function HomePage() {
-  const [searchTerm, setSearchTerm] = useState("");
-
-  const filteredProducts = products.filter((product) =>
-    product.title.toLowerCase().includes(searchTerm.toLowerCase())
-  );
+export default async function HomePage() {
+  const filteredProducts = products;
 
   return (
     <main className="pt-20 px-6 max-w-6xl mx-auto">
