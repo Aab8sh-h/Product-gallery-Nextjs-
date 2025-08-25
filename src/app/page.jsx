@@ -26,7 +26,7 @@ export default async function HomePage() {
               </p>
 
               <Link href={`/product/${product.id}`}>
-                <button className="mt-4 bg-blue-600 text-white px-4 py-1 rounded hover:bg-blue-700">
+                <button className="mt-4 bg-blue-600 text-white px-4 py-1 rounded hover:bg-blue-700 ">
                   View
                 </button>
               </Link>
